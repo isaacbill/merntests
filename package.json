@@ -1,0 +1,28 @@
+{
+  "name": "mern-week6",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:server && npm run test:client",
+    "test:server": "cross-env NODE_ENV=test jest --config server/jest.config.js",
+    "test:client": "cross-env BROWSER=none NODE_ENV=test jest --config client/jest.config.js",
+    "test:watch": "npm-run-all --parallel test:server:watch test:client:watch",
+    "test:server:watch": "cross-env NODE_ENV=test jest --config server/jest.config.js --watch",
+    "coverage": "npm run coverage:server && npm run coverage:client",
+    "coverage:server": "cross-env NODE_ENV=test jest --config server/jest.config.js --coverage",
+    "coverage:client": "cross-env NODE_ENV=test jest --config client/jest.config.js --coverage",
+    "e2e": "cypress open",               
+    "e2e:run": "cypress run",             
+    "lint": "eslint ."
+  
+},
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@simonsmith/cypress-image-snapshot": "^10.0.3",
+    "cypress": "^15.6.0"
+  }
+}
