@@ -1,7 +1,6 @@
 # MERN Week 6 Project
 
 This is a full-stack MERN (MongoDB, Express, React, Node.js) project for Week 6 of the course. It includes client and server sides with tests for both.
-
 ## Features
 
 - User login with simple authentication
